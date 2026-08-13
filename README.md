@@ -1,6 +1,6 @@
 # Moving-Average Crossover Backtest (SPY)
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/RickR-cloud/moving-average-backtest/blob/main/data_alt_project.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/RickR-cloud/moving-average-backtest/blob/main/backtest.ipynb)
 
 A beginner-friendly backtest testing whether a classic **50/200-day moving-average crossover** strategy can beat simply buying and holding the S&P 500. Built in Python as a personal learning project.
 
