@@ -58,5 +58,3 @@ Python, pandas, yfinance, matplotlib. Built and run in Google Colab.
 1. Open the notebook in Google Colab (or Jupyter).
 2. Install the data library: `!pip install yfinance`
 3. Run the cells top to bottom.
-
-*This is a personal learning project, not investment advice.*
